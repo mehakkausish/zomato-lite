@@ -1,0 +1,25 @@
+{
+  "name": "zomato-lite-reviews",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zomato Lite — fast, lightweight restaurant reviews listing and submission.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && node scripts/serve.mjs",
+    "preview": "node scripts/serve.mjs",
+    "db:setup": "node scripts/db.mjs setup",
+    "db:reset": "node scripts/db.mjs reset",
+    "db:moderate": "node scripts/db.mjs moderate",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
